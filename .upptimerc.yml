@@ -29,7 +29,7 @@ status-website:
     - title: Support
       href: https://sistava.com/en/support
   introTitle: "**Sistava** System Status"
-  introMessage: Real-time monitoring of Sistava services. If you are experiencing issues, please check below for current status and incident reports.
+  introMessage: These checks test whether the Sistava website and API respond. Checks can be delayed, and a green status or 100% uptime does not guarantee that all features are working or that no outage was missed.
 
 workflowSchedule:
   graphs: "0 0 * * *"
@@ -46,7 +46,7 @@ notifications:
 
 i18n:
   activeIncidents: Active Incidents
-  allSystemsOperational: All Systems Operational
+  allSystemsOperational: Last recorded checks passed
   incidentReport: "Incident Report for {0}"
   pastIncidents: Past Incidents
   # Footer credit — keeps the legal-entity context visible at the bottom of
