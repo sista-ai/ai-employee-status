@@ -11,7 +11,7 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 1045,
-    "timeDay": 714,
+    "timeDay": 753,
     "timeWeek": 768,
     "timeMonth": 1551,
     "timeYear": 1045,
@@ -29,10 +29,28 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 860,
-    "timeDay": 595,
+    "timeDay": 628,
     "timeWeek": 646,
     "timeMonth": 1854,
     "timeYear": 860,
+    "dailyMinutesDown": {}
+  },
+  {
+    "name": "Sistava Signing",
+    "url": "https://sign.sistava.com/api/health",
+    "icon": "https://sistava.com/global-assets/logo/sistava-logo.png",
+    "slug": "sistava-signing",
+    "status": "up",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
+    "time": 707,
+    "timeDay": 707,
+    "timeWeek": 707,
+    "timeMonth": 707,
+    "timeYear": 707,
     "dailyMinutesDown": {}
   }
 ]
