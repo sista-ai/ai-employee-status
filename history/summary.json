@@ -2,7 +2,7 @@
   {
     "name": "Sistava",
     "url": "https://sistava.com",
-    "icon": "https://sistava.com/global-assets/logo/sistava-logo.png",
+    "icon": "https://sistava.com/global-assets/logo/app-icon-192.png",
     "slug": "sistava",
     "status": "up",
     "uptime": "100.00%",
@@ -20,7 +20,7 @@
   {
     "name": "Sistava API",
     "url": "https://api.sistava.com/api/server-info/",
-    "icon": "https://sistava.com/global-assets/logo/sistava-logo.png",
+    "icon": "https://sistava.com/global-assets/logo/app-icon-192.png",
     "slug": "sistava-api",
     "status": "up",
     "uptime": "100.00%",
@@ -38,7 +38,7 @@
   {
     "name": "Sistava Signing",
     "url": "https://sign.sistava.com/api/health",
-    "icon": "https://sistava.com/global-assets/logo/sistava-logo.png",
+    "icon": "https://sistava.com/global-assets/logo/app-icon-192.png",
     "slug": "sistava-signing",
     "status": "up",
     "uptime": "100.00%",
