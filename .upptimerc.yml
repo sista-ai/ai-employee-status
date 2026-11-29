@@ -11,6 +11,10 @@ sites:
     url: https://api.sistava.com/api/server-info/
     icon: https://sistava.com/global-assets/logo/sistava-logo.png
 
+  - name: Sistava Signing
+    url: https://sign.sistava.com/api/health
+    icon: https://sistava.com/global-assets/logo/sistava-logo.png
+
 assignees:
   - Mahmoudz
 
