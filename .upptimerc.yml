@@ -5,15 +5,15 @@ user-agent: sista-ai
 sites:
   - name: Sistava
     url: https://sistava.com
-    icon: https://sistava.com/global-assets/logo/sistava-logo.png
+    icon: https://sistava.com/global-assets/logo/app-icon-192.png
 
   - name: Sistava API
     url: https://api.sistava.com/api/server-info/
-    icon: https://sistava.com/global-assets/logo/sistava-logo.png
+    icon: https://sistava.com/global-assets/logo/app-icon-192.png
 
   - name: Sistava Signing
     url: https://sign.sistava.com/api/health
-    icon: https://sistava.com/global-assets/logo/sistava-logo.png
+    icon: https://sistava.com/global-assets/logo/app-icon-192.png
 
 assignees:
   - Mahmoudz
@@ -24,7 +24,7 @@ status-website:
   theme: dark
   css: "body { --body-background-color: #1e242e; --card-background-color: #262d38; } .nav { background-color: #1e242e; border-bottom-color: #3d4654; } a { color: #a3b5ff; } svg path[fill] { fill: #5a6cf6 !important; } svg path[stroke] { stroke: #5a6cf6 !important; } svg path[fill-opacity] { fill: #5a6cf6 !important; }"
   logoUrl: https://sistava.com/global-assets/logo/sistava-logo.png
-  favicon: https://sistava.com/global-assets/logo/sistava-logo.png
+  favicon: https://sistava.com/global-assets/logo/app-icon-192.png
   navbar:
     - title: Status
       href: /
